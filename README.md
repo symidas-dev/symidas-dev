@@ -2,9 +2,9 @@
 
 # 👋 Hi! I'm Javier Liaño, aka. Midas
 
-### Software Engineering student & developer building modular systems, Nix infrastructure, and clean web apps.
+### Software Engineering student, curious learner & developer in the making.
 
-*Estudiante de Ingeniería Informática y desarrollador construyendo sistemas modulares, infraestructura Nix y apps web.*
+*Estudiante de Ingeniería Informática, curioso por naturaleza y desarrollador en formación.*
 
 Explore my [Portfolio / Portafolios](https://symidas-dev.github.io/)
 
